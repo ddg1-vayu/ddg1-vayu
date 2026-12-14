@@ -15,7 +15,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 September 2017 - To: 11 December 2026
+From: 16 September 2017 - To: 12 December 2026
 
 Total Time: 5,158 hrs 23 mins
 
